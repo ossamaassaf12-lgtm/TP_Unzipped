@@ -1,12 +1,21 @@
+vous êtes un employé (Alice) qui souhaite valider son augmentation mais le directeur (David) ne l'a pas encore validée
+
+Objectif : vous devez augmenter vos privilèges et pouvoir accéder au script dans les fichiers du directeur pour exécuter le script et valider votre augmentation
+
+Vous devez exploiter l'erreur humaine et essayer de passer d'un compte à un autre pour atteindre David
+
+
+
 Pour créer le défi
 
 
 
-1- vous exécutez d'abord creation_Etape_1.sh
+1- vous exécutez d'abord creation_Etape_1.sh (Vous Devez etre root) 
 
 
 2- Passez à Alice et entrer son mot de passe
 	command su alice & Entrez le mot pass
+	# les mots pass sont dans 
 
 3- vous exécutez comme tu est alice creation_alice_1.sh
 
